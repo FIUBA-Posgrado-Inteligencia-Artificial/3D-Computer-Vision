@@ -17,4 +17,4 @@ La asignatura aborda la visión por computadora 3D desde sus fundamentos geomét
 5. **Percepción 3D:** Localización, mapeo y comprensión del entorno en tiempo real para robots, vehículos autónomos y realidad aumentada.
 6. **Renderizado neural:** Reconstrucción fotorrealista de escenas y separación de geometría, material e iluminación.
 7. **Humanos en 3D:** Modelado, reconstrucción y animación de personas, con aplicaciones en avatares y biometría.
-8. **Generación 3D y Digital Twins:** Generación de contenido 3D, simulación y construcción de gemelos digitales. Presentación de proyectos finales.
+8. **Generación 3D y Digital Twins:** Generación de contenido 3D, simulación y construcción de gemelos digitales. 
